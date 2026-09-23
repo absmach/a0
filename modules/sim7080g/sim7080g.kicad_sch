@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "A0 - SIM7080G Module")
-		(date "2026-07-14")
-		(rev "v0.5.0")
+		(date "2026-09-22")
+		(rev "v0.5.1")
 		(company "Abstract Machines")
 		(comment 1 "Designed By: Osodo Rodney")
 		(comment 2 "Approved By: Jones Kisaka")
@@ -3206,29 +3206,27 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -20.066 44.196 0)
+			(property "Reference" "U2"
+				(at 0 48.26 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
 			(property "Value" "SIM7080G"
-				(at -20.066 -105.156 0)
+				(at 0 45.72 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Footprint" "SIM7080G:XCVR_SIM7080G"
+			(property "Footprint" "modules:SIM7080G"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3308,6 +3306,17 @@
 						(size 1.27 1.27)
 					)
 					(justify bottom)
+				)
+			)
+			(property "JLCPCB" "C2943992"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
 				)
 			)
 			(symbol "SIM7080G_0_0"
@@ -3628,7 +3637,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin power_out line
 					(at -25.4 -27.94 0)
 					(length 5.08)
 					(name "SIM_VDD"
@@ -3981,24 +3990,6 @@
 						)
 					)
 					(number "39"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 25.4 33.02 180)
-					(length 5.08)
-					(name "VDD_EXT"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "40"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -4542,6 +4533,193 @@
 						(effects
 							(font
 								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SIM7080G_1_0"
+				(pin power_out line
+					(at 25.4 33.02 180)
+					(length 5.08)
+					(name "VDD_EXT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TPS22945DCKR:TPS22945DCKR"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPS22945DCKR"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22945.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS22945DCKR_0_1"
+				(rectangle
+					(start -10.16 -5.08)
+					(end 10.16 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_out line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 12.7 -1.27 180)
+					(length 2.54)
+					(name "~{OC}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 1.27 180)
+					(length 2.54)
+					(name "ON"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -5667,6 +5845,12 @@
 		(uuid "042c8ce5-343b-4daa-a89f-c55ba4a79c5e")
 	)
 	(junction
+		(at 22.86 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d7e533f-6efd-4941-926e-4a940204ee07")
+	)
+	(junction
 		(at 128.27 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5701,6 +5885,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "259b889f-d0b9-444b-a1be-40e292ebc721")
+	)
+	(junction
+		(at 60.96 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3986374f-5206-4931-81ce-ca2267b5c70c")
 	)
 	(junction
 		(at 233.68 180.34)
@@ -5779,6 +5969,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6a379b8f-69e5-4482-b129-077ff9c92f3f")
+	)
+	(junction
+		(at 60.96 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b2c5634-54a2-4256-b2e2-392281dd0827")
 	)
 	(junction
 		(at 83.82 220.98)
@@ -5901,6 +6097,12 @@
 		(uuid "b69e2b74-b4f3-4155-8b54-8a32612b2975")
 	)
 	(junction
+		(at 25.4 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6da3f41-ff0e-4e41-bf34-f2dada0e310d")
+	)
+	(junction
 		(at 389.89 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6003,20 +6205,12 @@
 		(uuid "fb9c6c86-ebb8-44c2-8d90-9141e4b9d0db")
 	)
 	(no_connect
-		(at 226.06 255.27)
-		(uuid "108d2b04-b77d-4d1c-833e-80d5bd93e5aa")
-	)
-	(no_connect
 		(at 120.65 121.92)
 		(uuid "1154c30a-0755-4f77-8532-338d455c6f3a")
 	)
 	(no_connect
 		(at 250.19 260.35)
 		(uuid "1eb4bc42-5277-4dc7-87a3-f3ce2f0aac70")
-	)
-	(no_connect
-		(at 69.85 114.3)
-		(uuid "381d4867-71ac-4fb8-b068-179bddc907cc")
 	)
 	(no_connect
 		(at 69.85 58.42)
@@ -6045,6 +6239,14 @@
 	(no_connect
 		(at 120.65 104.14)
 		(uuid "94a6e1d6-f2e1-46f0-ac57-24f31a6d8b42")
+	)
+	(no_connect
+		(at 250.19 255.27)
+		(uuid "94df4cb3-f142-4a1f-9ec2-27f2c0a9f1ff")
+	)
+	(no_connect
+		(at 53.34 140.97)
+		(uuid "98d03cd9-7658-4ad7-8cfc-069faf2b5cdc")
 	)
 	(no_connect
 		(at 120.65 68.58)
@@ -6213,6 +6415,16 @@
 			(type default)
 		)
 		(uuid "07021e39-151a-439a-96e4-6331c180dc23")
+	)
+	(wire
+		(pts
+			(xy 27.94 142.24) (xy 25.4 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "086f9f49-0867-4b7b-aacc-6ee319346df2")
 	)
 	(wire
 		(pts
@@ -6436,6 +6648,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 255.27) (xy 226.06 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18054253-3821-4fca-9a8d-5fa7dc1450c2")
+	)
+	(wire
+		(pts
 			(xy 214.63 36.83) (xy 218.44 36.83)
 		)
 		(stroke
@@ -6473,6 +6695,16 @@
 			(type default)
 		)
 		(uuid "1b64ca89-d1a6-496e-80a0-cfa0c38b9f37")
+	)
+	(wire
+		(pts
+			(xy 15.24 137.16) (xy 27.94 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c8824e5-0655-4792-a70c-db3f59d0e463")
 	)
 	(wire
 		(pts
@@ -6623,16 +6855,6 @@
 			(type default)
 		)
 		(uuid "2a749a47-ddbc-4f22-b4c2-7d721efdd4c6")
-	)
-	(wire
-		(pts
-			(xy 252.73 255.27) (xy 250.19 255.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c5f3719-2520-41ae-b899-8de6fe906142")
 	)
 	(wire
 		(pts
@@ -6866,6 +7088,16 @@
 	)
 	(wire
 		(pts
+			(xy 15.24 151.13) (xy 15.24 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46430c2d-03e0-4069-9106-4064964d9d34")
+	)
+	(wire
+		(pts
 			(xy 38.1 229.87) (xy 38.1 234.95)
 		)
 		(stroke
@@ -6953,6 +7185,16 @@
 			(type default)
 		)
 		(uuid "4d042af4-bb9d-47a4-9442-0cec73d2e4e2")
+	)
+	(wire
+		(pts
+			(xy 25.4 156.21) (xy 33.02 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dbf0514-3066-4b8e-96c9-49a381544d9c")
 	)
 	(wire
 		(pts
@@ -7196,6 +7438,16 @@
 	)
 	(wire
 		(pts
+			(xy 15.24 139.7) (xy 15.24 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b39c222-c016-4300-977c-a53849b967a0")
+	)
+	(wire
+		(pts
 			(xy 72.39 266.7) (xy 72.39 276.86)
 		)
 		(stroke
@@ -7283,6 +7535,16 @@
 			(type default)
 		)
 		(uuid "7640c873-9aeb-42cc-846f-c246f7b356d0")
+	)
+	(wire
+		(pts
+			(xy 25.4 142.24) (xy 25.4 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76c0e98c-3e4c-423a-98cf-08f8ac126e1a")
 	)
 	(wire
 		(pts
@@ -7403,6 +7665,16 @@
 			(type default)
 		)
 		(uuid "85b0a5ea-cfba-48c1-93fc-50f3b6345c48")
+	)
+	(wire
+		(pts
+			(xy 46.99 116.84) (xy 46.99 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "870b24da-1f70-4326-9a22-752c13bd7bcd")
 	)
 	(wire
 		(pts
@@ -7556,6 +7828,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 120.65) (xy 60.96 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98d7ca16-8dbd-4592-ad68-c7b1da0b39f2")
+	)
+	(wire
+		(pts
 			(xy 256.54 115.57) (xy 242.57 115.57)
 		)
 		(stroke
@@ -7583,6 +7865,16 @@
 			(type default)
 		)
 		(uuid "9b6d9969-f7d1-44b4-9baf-0d09b3610240")
+	)
+	(wire
+		(pts
+			(xy 69.85 114.3) (xy 60.96 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c4bf3b4-97bc-4c48-9aee-0ac87eddea90")
 	)
 	(wire
 		(pts
@@ -7656,6 +7948,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 154.94) (xy 60.96 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a084a048-2a18-47d7-9311-e9bc01e5ebf6")
+	)
+	(wire
+		(pts
 			(xy 314.96 217.17) (xy 314.96 210.82)
 		)
 		(stroke
@@ -7726,6 +8028,16 @@
 	)
 	(wire
 		(pts
+			(xy 22.86 132.08) (xy 22.86 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7e3766b-2978-446a-82d3-54a7fb414f2e")
+	)
+	(wire
+		(pts
 			(xy 270.51 120.65) (xy 270.51 124.46)
 		)
 		(stroke
@@ -7766,6 +8078,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 120.65) (xy 60.96 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adbf880b-fbcb-43e8-911a-aab77056db02")
+	)
+	(wire
+		(pts
 			(xy 222.25 250.19) (xy 226.06 250.19)
 		)
 		(stroke
@@ -7773,6 +8095,16 @@
 			(type default)
 		)
 		(uuid "adcf055a-dea7-4b4c-a0e3-47c55ddc8c51")
+	)
+	(wire
+		(pts
+			(xy 60.96 114.3) (xy 60.96 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "addbec23-58db-4492-ac62-24ed0081624e")
 	)
 	(wire
 		(pts
@@ -7973,6 +8305,16 @@
 			(type default)
 		)
 		(uuid "c9dbbc2c-5f73-4f45-a242-3c68641b87a7")
+	)
+	(wire
+		(pts
+			(xy 25.4 157.48) (xy 25.4 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caa64962-5d8c-4fa8-b689-3c1fe5ad180e")
 	)
 	(wire
 		(pts
@@ -8256,6 +8598,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 167.64) (xy 25.4 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4b25a0a-311e-4bbc-bed8-2f67b97f988a")
+	)
+	(wire
+		(pts
 			(xy 245.11 36.83) (xy 254 36.83)
 		)
 		(stroke
@@ -8356,6 +8708,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 138.43) (xy 60.96 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f294d1b0-8eb0-43cf-ba8a-991c0967e95a")
+	)
+	(wire
+		(pts
 			(xy 36.83 182.88) (xy 36.83 185.42)
 		)
 		(stroke
@@ -8383,6 +8745,16 @@
 			(type default)
 		)
 		(uuid "f48884b3-5fa4-4b0f-91aa-a31c8c3c6886")
+	)
+	(wire
+		(pts
+			(xy 60.96 138.43) (xy 53.34 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5593fed-d099-4c3d-8e3e-3da619d7054e")
 	)
 	(wire
 		(pts
@@ -8527,29 +8899,6 @@
 			)
 		)
 	)
-	(global_label "SIM7080G_RX"
-		(shape input)
-		(at 252.73 252.73 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "05758bc7-4d8e-4b33-b0a2-1975614cb0eb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 268.536 252.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "SIM_CTS"
 		(shape input)
 		(at 76.2 256.54 180)
@@ -8642,6 +8991,50 @@
 			)
 		)
 	)
+	(global_label "GNSS_ANT_PWR"
+		(shape input)
+		(at 184.15 162.56 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2ad04e9b-f2a4-4df3-8e42-4f2e775f1f27")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 184.15 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SIM7080G_TX"
+		(shape input)
+		(at 252.73 252.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3599d755-6f2b-4448-806f-deff89b858af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 252.73 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "SIM_DTR"
 		(shape input)
 		(at 76.2 259.08 180)
@@ -8688,18 +9081,18 @@
 			)
 		)
 	)
-	(global_label "SIM7080G_TX"
+	(global_label "SIM7080G_DCD"
 		(shape input)
-		(at 252.73 250.19 0)
+		(at 222.25 255.27 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "46272f6e-d053-4e39-a1ed-85bdbad7ab90")
+		(uuid "4e39b128-938f-45fd-91ac-cde28c11ff51")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 268.2336 250.19 0)
+			(at 222.25 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8707,7 +9100,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 	)
@@ -8777,6 +9169,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "GNSS_ANT_PWR"
+		(shape output)
+		(at 33.02 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "56b9666b-6e64-42b3-8302-646cd44fc081")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 33.02 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -9173,6 +9587,28 @@
 	)
 	(global_label "SIM7080G_RX"
 		(shape input)
+		(at 252.73 250.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9e5e6f6e-1760-409e-903f-7677bc427b29")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 252.73 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SIM7080G_RX"
+		(shape input)
 		(at 96.52 251.46 0)
 		(effects
 			(font
@@ -9298,29 +9734,6 @@
 		(uuid "bc01cfc0-d1e7-4d77-9dd4-39952a3a7e5d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 130.3481 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "SIM7080G_DCD"
-		(shape input)
-		(at 252.73 255.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c1a24c2c-958c-41a4-8ae7-941bdd125e8a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 269.8665 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10603,6 +11016,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 15.24 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b14be60-3072-499b-a0e5-6723f8eec549")
+		(property "Reference" "#PWR053"
+			(at 15.24 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 15.24 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 15.24 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 15.24 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 15.24 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1a34912-5a72-4b0d-8bf7-dfe13c16d457")
+		)
+		(instances
+			(project "sim7080g"
+				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L")
 		(at 219.71 186.69 180)
 		(unit 1)
@@ -10921,7 +11411,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C17408"
+		(property "JLCPCB" "C17414"
 			(at 38.1 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -10953,7 +11443,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -11375,7 +11865,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_Coaxial"
+		(property "Value" "U.FL-R-SMT-1(80)"
 			(at 267.97 181.9031 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11430,7 +11920,7 @@
 				)
 			)
 		)
-		(property "Note" "ACTIVE GNSS ANTENNA ONLY - centre pin carries +3V3 DC via R3/L2 bias tee. A passive antenna with a DC-shorted feed draws ~300mA and destroys R3. Silkscreen must warn."
+		(property "Note" "GNSS antenna. Centre pin carries switched +3V3 DC (U5 -> R3 -> L2 bias tee) for an ACTIVE antenna, off by default. U5 limits a short to 100-200mA in 10ms bursts every ~80ms. For a PASSIVE antenna keep GPIO1 low (bias off). SIMCom recommends an external LNA with passive antennas."
 			(at 264.16 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11600,7 +12090,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C15008"
+		(property "JLCPCB" ""
 			(at 223.52 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -12453,7 +12943,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -12598,6 +13088,98 @@
 			(project "sim7080g"
 				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
 					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 25.4 161.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "48cbc6b4-3d08-476a-8979-2b2b6ee17fb9")
+		(property "Reference" "C21"
+			(at 26.035 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 26.035 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 25.4 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 25.4 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C49678"
+			(at 25.4 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cad4ce64-1c92-428e-ac5e-b8921dec28b4")
+		)
+		(pin "2"
+			(uuid "da2b27ac-81ae-4e85-a4cf-b9ee91884cbd")
+		)
+		(instances
+			(project "sim7080g"
+				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -13518,6 +14100,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 46.99 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "596322cf-b6ec-402f-86f3-1623b155aef3")
+		(property "Reference" "TP6"
+			(at 47.498 111.506 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 47.752 115.316 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 52.07 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 46.99 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf2c7994-2e0e-4886-986e-e0b3635e65d7")
+		)
+		(instances
+			(project "sim7080g"
+				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 336.55 114.3 90)
 		(unit 1)
@@ -13779,6 +14439,116 @@
 		)
 	)
 	(symbol
+		(lib_id "TPS22945DCKR:TPS22945DCKR")
+		(at 40.64 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5f54ee50-39d2-40a1-a843-d37e8e6cb99e")
+		(property "Reference" "U5"
+			(at 40.64 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS22945DCKR"
+			(at 40.64 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22945.pdf"
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "5.5V current-limited load switch, 100mA min limit, auto-restart, active-high ON"
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C47507"
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Active GNSS antenna power switch. ON driven by SIM7080G GPIO1 (pin 57): AT+SGPIO=0,1,1,1 = on, AT+SGPIO=0,1,1,0 = off. R21 holds it off while the modem boots or is powered down. Limits a shorted antenna to 100-200mA in 10ms bursts every ~80ms."
+			(at 40.64 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "8e3935fa-a0d7-4ae5-8713-d5bd99897fd9")
+		)
+		(pin "4"
+			(uuid "c238fcf9-3439-432b-a30b-d8a781d82191")
+		)
+		(pin "5"
+			(uuid "89419af2-0fc0-4d1d-9f2d-7234fd06e3ae")
+		)
+		(pin "1"
+			(uuid "1a87cd8b-fc4c-4c56-936e-8ee42cffb025")
+		)
+		(pin "2"
+			(uuid "21dbddba-dcf6-4449-b211-a904734a11b2")
+		)
+		(instances
+			(project "sim7080g"
+				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 326.39 177.8 0)
 		(unit 1)
@@ -13972,7 +14742,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_Coaxial"
+		(property "Value" "U.FL-R-SMT-1(80)"
 			(at 274.32 117.1331 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14263,8 +15033,19 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C7529386"
+		(property "LCSC Part" ""
 			(at 284.48 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C7529386"
+			(at 284.48 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14308,6 +15089,83 @@
 			(project "sim7080g"
 				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 22.86 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6483f4e0-a391-4385-843d-336804443cc6")
+		(property "Reference" "#PWR047"
+			(at 22.86 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 22.86 128.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 22.86 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 22.86 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "969be249-ea96-4106-a44f-1dbaefe43e94")
+		)
+		(instances
+			(project "sim7080g"
+				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -14405,12 +15263,104 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 15.24 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6807bcfd-9301-44be-8ea3-ab898925a755")
+		(property "Reference" "C20"
+			(at 15.875 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 15.875 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 15.24 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 15.24 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 15.24 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C28323"
+			(at 15.24 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7fedc28a-8a1d-4216-b948-b7813590354f")
+		)
+		(pin "2"
+			(uuid "8ea15acb-2435-4351-ac32-2e641f682226")
+		)
+		(instances
+			(project "sim7080g"
+				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
+					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 53.34 246.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -14584,7 +15534,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "KT-0805Y"
 			(at 330.2 188.2774 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14639,7 +15589,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C965816"
+		(property "JLCPCB" "C2296"
 			(at 326.39 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -14660,6 +15610,96 @@
 			(project "sim7080g"
 				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
 					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 60.96 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6b0e72e5-9670-4bb5-9d56-de9515285c8f")
+		(property "Reference" "R21"
+			(at 62.992 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100K"
+			(at 60.96 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 60.96 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 60.96 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C149504"
+			(at 60.96 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b1a9a40-cbdf-414d-8b25-eb954cf59cf0")
+		)
+		(pin "2"
+			(uuid "635cf01f-ae70-4d2f-b0e0-85cde777aa37")
+		)
+		(instances
+			(project "sim7080g"
+				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -15498,7 +16538,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "KT-0805Y"
 			(at 393.7 188.2774 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15553,7 +16593,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C965816"
+		(property "JLCPCB" "C2296"
 			(at 389.89 185.42 90)
 			(hide yes)
 			(show_name no)
@@ -15580,12 +16620,89 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 60.96 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83f6391c-447d-4ff4-9796-a36e32a6726d")
+		(property "Reference" "#PWR056"
+			(at 60.96 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 60.96 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 60.96 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a477f9c4-8491-444d-a221-baacfe741515")
+		)
+		(instances
+			(project "sim7080g"
+				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 224.79 55.88 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -15689,7 +16806,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -16204,6 +17321,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 25.4 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94b301cc-720e-404a-8fab-4395e55dca41")
+		(property "Reference" "#PWR054"
+			(at 25.4 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 25.4 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 25.4 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6cc28ab-0b38-4037-b8bd-65a1e3d523c2")
+		)
+		(instances
+			(project "sim7080g"
+				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 184.15 187.96 180)
 		(unit 1)
@@ -16418,12 +17612,89 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 40.64 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9735747c-2099-4261-94b4-59dd71cc49eb")
+		(property "Reference" "#PWR055"
+			(at 40.64 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 40.64 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 40.64 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "914e0f5e-ca2e-4c2e-b8b1-c9114613c765")
+		)
+		(instances
+			(project "sim7080g"
+				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 129.54 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -16890,7 +18161,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C15008"
+		(property "JLCPCB" ""
 			(at 242.57 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -18123,7 +19394,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -18215,87 +19486,6 @@
 			(project "sim7080g"
 				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
 					(reference "C10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 226.06 180.34 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d16596be-ea2d-4fbe-93df-d701ad8c716e")
-		(property "Reference" "C18"
-			(at 223.52 179.705 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DNP"
-			(at 228.6 179.705 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 226.06 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 226.06 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a7850910-427a-458d-9b65-95afc8126f53")
-		)
-		(pin "2"
-			(uuid "e199bb77-e439-421a-85f2-a22f94f0a401")
-		)
-		(instances
-			(project "sim7080g"
-				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
-					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -18765,6 +19955,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 226.06 180.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e800d7f8-89cf-42cd-99d6-2cc7a564d5fd")
+		(property "Reference" "R17"
+			(at 226.06 178.308 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 226.06 180.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 226.06 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 226.06 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C17168"
+			(at 226.06 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "090794a0-af41-4a85-bc0a-23e40c780a28")
+		)
+		(pin "1"
+			(uuid "932c0a70-a9c6-4801-974e-ebd7fff58d94")
+		)
+		(instances
+			(project "sim7080g"
+				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Logic_LevelTranslator:TXB0108PW")
 		(at 86.36 256.54 0)
 		(unit 1)
@@ -18821,6 +20101,17 @@
 			)
 		)
 		(property "Description" "8-Bit Bidirectional Voltage-Level Translator, Auto Direction Sensing and ±15-kV ESD Protection, 1.2 - 3.6V APort, 1.65 - 5.5V BPort, TSSOP-20"
+			(at 86.36 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C53406"
 			(at 86.36 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -19143,8 +20434,19 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C48677"
+		(property "LCSC Part" ""
 			(at 257.81 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C48677"
+			(at 257.81 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19426,84 +20728,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 184.15 162.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f6d8ff7f-b1d8-45a3-9e8d-9bcb2a27a9b0")
-		(property "Reference" "#PWR047"
-			(at 184.15 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 184.15 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.15 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 184.15 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c670587c-98db-46ea-a5a5-064b35625826")
-		)
-		(instances
-			(project "sim7080g"
-				(path "/a8e74c8a-a5f3-4d7f-8c0c-9f9c8fb93d8e"
-					(reference "#PWR047")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 74.93 227.33 0)
 		(mirror x)
@@ -19759,7 +20983,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
